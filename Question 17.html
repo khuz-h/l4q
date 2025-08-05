@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Adding Headings</title>
+    </head>
+    <body>
+        <script>
+            const items = ["Javascript", "HTML", "CSS", "React", "Node.js"];
+             items.forEach(item => {
+                const heading = document.createElement("h1");
+
+                heading.textContent = item;
+                heading.style.color = "blue";
+                heading.style.fontFamily = "Arial";
+                heading.style.fontSize = "24px";
+                document.body.appendChild(heading);
+             });
+        </script>
+    </body>
+</html>
